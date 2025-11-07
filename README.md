@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server for generating images using OpenAI's DALL-E 3 model. This server enables ChatGPT and other MCP-compatible clients to generate high-quality images from text prompts.
 
+<a href="https://glama.ai/mcp/servers/@szabadkai/imagegen-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@szabadkai/imagegen-mcp/badge" alt="DALL-E Server MCP server" />
+</a>
+
 ## Features
 
 - **DALL-E 3 Integration**: Uses OpenAI's latest image generation model
